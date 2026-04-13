@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    height: 100%;
+}
+
+.Wrapper{
+    height: 100vh;
+    background: linear-gradient(
+     to right,
+     #ecfff8,
+     #eaf8ff,
+     #f1f0ff
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Main-Container{
+    width: 350px;
+    /*min-height: 300px;*/
+    border-radius: 2rem;
+    padding: 1rem;
+   /* background-color: rgba(128, 128, 128, 0.2);*/
+    background: linear-gradient(
+    135deg,
+    #cfe9df,
+    #c8def6,
+    #d3d0f5
+);
+
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 10px black;
+}
+.Header{
+    width: 100%;
+}
+.Heading{
+    color: rgb(0, 0, 0);
+    letter-spacing: .1rem;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 1.6rem;
+    text-align: center;
+    text-transform: uppercase;
+    padding: .5rem 0;
+    text-shadow: 0 0 .3rem rgb(183, 101, 101);
+   /* background-color: rgb(71, 71, 70);*/
+}
+.Passward-dash{
+    display: flex;
+    justify-content: space-between;
+    padding : .5rem 0;
+   /* background-color: rgb(231, 155, 155);*/
+    align-items: center;
+}
+#passField{
+   /* background: #000;*/
+    height: 2.6rem;
+    width: 16.5rem;
+    border: none; 
+    font-size: small;
+    font-weight: bold;
+    padding: 0 1rem;
+    border-radius: .7rem;
+    
+}
+.copyIconField{
+    position: relative;
+}
+.copySymbol{
+    font-size: larger;
+    color: rgb(29, 38, 29);
+}
+.copyNote{
+    position: absolute;
+    top: -2rem;
+    left: -1.7rem;
+    padding: .2rem 1rem;
+    border-radius: 1rem;
+    opacity: 0;
+    scale: 0;
+    color: white;
+    background-color: black;
+}
+.active{
+    opacity: 1;
+    scale: 1;
+}
+.Second_Box{
+    padding: 1rem 0;
+    display: flex;
+    flex-direction: column;
+
+}
+.Length-dash{
+    color : rgb(30, 30, 36);
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: .5rem 0;
+}
+.slideBar{
+    appearance: none;
+    width:16rem;
+    height: .5rem;
+    border-radius: 1rem;
+    margin: 3% 0;
+}
+.slideBar:focus{
+    border: 1.5px solid #008d59;
+}
+.slideBar::-webkit-slider-thumb{
+    appearance: none;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: yellow;
+    border: 1px solid yellow;
+    box-shadow: 0 0 10px yellow;
+}
+.slideBar::-webkit-slider-thumb:hover{
+    background-color: rgb(66, 63, 63);
+}
+#options{
+    display: flex;
+    flex-direction: column;
+    padding: 3% 0;
+    font-size: 1.2rem;
+    font-family:cursive;
+}
+#StrengthBox{
+    font-family:monospace;
+    color: white;
+    text-shadow: 0 0 4px black;
+    font-size: x-large;
+    display: flex;
+    font-weight: 900;
+    letter-spacing: .15rem;
+    justify-content: space-between;
+    color: yellow;
+    padding: .7rem 0;
+}
+#StrIndecator{
+   height: 1rem;
+   width: 1rem;
+   border-radius: 50%;
+}
+
+#GenPassBtn{
+    color: rgb(248, 248, 248);
+    background: linear-gradient(
+    135deg,
+    #a718df,
+    #06e27b
+);
+    border:none;
+    height: 2rem;
+    justify-self: center;
+    border-radius: 1.1rem;
+}

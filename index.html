@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passward-Generator By Sid</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  crossorigin="anonymous"
+  referr    erpolicy="no-referrer"
+/>  
+
+
+    <link rel="icon" type="image" href="Favicon.jpg">
+</head>
+<body>
+    <div class="Wrapper">
+        <div class="Main-Container">
+        <div class="Header">
+
+            <h1 class="Heading">
+                Passward Generator
+            </h1>
+
+            <div class="Passward-dash">
+                <input readonly id="passField" placeholder="PASSWARD">
+                <div class="copyIconField">
+                    <span class="copyNote" copy-note></span>
+                    <i class="fa-solid fa-copy copySymbol" id="copyIcon"></i>
+                </div>
+            </div>
+
+        </div>
+
+         <!-- Second box -->
+    <div class="Second_Box">
+
+          
+        <div class="Length-dash">
+           <P id="length-text">Charecter Length : </P>
+            <p class="Length-Count">0</p>
+        </div>
+        <!-- slidelBar -->
+       <input type="range" min="0" max="18" value="9" class="slideBar">
+       <!-- Radiobuttons -->
+        <div id="options">
+            <div>
+                <input type="checkbox" id="upercase" checked>
+            <label for="upercase">Include UperCase Charecters</label>
+            </div>
+            
+            <div>
+            <input type="checkbox" id="lowercase">
+            <label for="lowercase">Include LowerCase Charecters</label>
+            </div>
+
+            <div>
+            <input type="checkbox" id="number">
+            <label for="number">Include Numbers</label>
+            </div>
+            <div>
+            <input type="checkbox" id="symbols">
+            <label for="symbols">Include Symbols</label>
+            </div>
+        </div>
+        `
+        <!-- Strength Box -->
+         <div id="StrengthBox">
+            <p>STRENGTH</p>
+                <div id="StrIndecator"></div>
+         </div>
+
+         <!-- Generate password btn -->
+          <Button id="GenPassBtn">Generate Passward <i class="fa-solid fa-arrow-right"></i></Button>
+     </div>
+    
+    </div>
+    
+</div>
+
+    <script src="styles.js"></script>
+</body>
+</html>
